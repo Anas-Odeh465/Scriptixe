@@ -1,0 +1,20 @@
+frontend/
+├── public/
+│   └── assets/               ← صور وأيقونات ثابتة
+├── src/
+│   ├── api/                  ← الاتصال مع الباك إند (axios أو fetch)
+│   ├── assets/               ← صور + ملفات CSS/Fonts خاصة بالمشروع
+│   ├── components/           ← مكونات عامة (Buttons, Navbar, Footer...)
+│   ├── hooks/                ← custom hooks (مثل useFetch، useAuth)
+│   ├── layouts/              ← تصميم الصفحات العامة (DashboardLayout...)
+│   ├── pages/                ← صفحات الموقع (Home, Login, Dashboard...)
+│   ├── context/              ← React Context (AuthContext, ThemeContext)
+│   ├── routes/               ← تنظيم الروترات (React Router)
+│   ├── services/             ← ملفات API منظمة (UserService, AuthService)
+│   ├── utils/                ← دوال مساعدة (formatDate, validateEmail)
+│   ├── styles/               ← ملفات CSS أو Tailwind config
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── package.json
+└── vite.config.js
